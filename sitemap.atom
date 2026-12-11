@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+
+  <title>UFile Knowledge Base Updates</title>
+  <id>https://ufileknowledgebooks.zohodesk.com/</id>
+  <link href="https://ufileknowledgebooks.zohodesk.com/portal/en/kb/ufiledocumentationbox"/>
+  <updated>2026-12-11T00:00:00Z</updated>
+
+  <entry>
+    <title>UFile Documentation Box</title>
+    <id>https://ufileknowledgebooks.zohodesk.com/portal/en/kb/ufiledocumentationbox</id>
+    <link href="https://ufileknowledgebooks.zohodesk.com/portal/en/kb/ufiledocumentationbox"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+  </entry>
+
+  <entry>
+    <title>General Documentation</title>
+    <id>https://ufileknowledgebooks.zohodesk.com/portal/en/kb/ufiledocumentationbox/general</id>
+    <link href="https://ufileknowledgebooks.zohodesk.com/portal/en/kb/ufiledocumentationbox/general"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+  </entry>
+
+  <entry>
+    <title>UFile CA Login</title>
+    <id>https://ufileknowledgebooks.zohodesk.com/portal/en/kb/articles/ufile-ca-login</id>
+    <link href="https://ufileknowledgebooks.zohodesk.com/portal/en/kb/articles/ufile-ca-login"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+  </entry>
+
+  <entry>
+    <title>Login UFile</title>
+    <id>https://ufileknowledgebooks.zohodesk.com/portal/en/kb/articles/login-ufile</id>
+    <link href="https://ufileknowledgebooks.zohodesk.com/portal/en/kb/articles/login-ufile"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+  </entry>
+
+  <entry>
+    <title>UFile Download and Installation</title>
+    <id>https://ufileknowledgebooks.zohodesk.com/portal/en/kb/articles/ufile-download-and-installation</id>
+    <link href="https://ufileknowledgebooks.zohodesk.com/portal/en/kb/articles/ufile-download-and-installation"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+  </entry>
+
+  <entry>
+    <title>Download UFile</title>
+    <id>https://ufileknowledgebooks.zohodesk.com/portal/en/kb/articles/download-ufile</id>
+    <link href="https://ufileknowledgebooks.zohodesk.com/portal/en/kb/articles/download-ufile"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+  </entry>
+
+  <entry>
+    <title>UFile Tax Software Download</title>
+    <id>https://ufileknowledgebooks.zohodesk.com/portal/en/kb/articles/ufile-download-tax-software-for-canadians-get-the-best-tax-refund</id>
+    <link href="https://ufileknowledgebooks.zohodesk.com/portal/en/kb/articles/ufile-download-tax-software-for-canadians-get-the-best-tax-refund"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+  </entry>
+
+  <entry>
+    <title>UFile Login Canada</title>
+    <id>https://ufileknowledgebooks.zohodesk.com/portal/en/kb/articles/ufile-login-canada-online-profile-access-important-details-to-review-before-starting-your-tax-return</id>
+    <link href="https://ufileknowledgebooks.zohodesk.com/portal/en/kb/articles/ufile-login-canada-online-profile-access-important-details-to-review-before-starting-your-tax-return"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+  </entry>
+
+  <entry>
+    <title>UFile Account Access</title>
+    <id>https://ufileknowledgebooks.zohodesk.com/portal/en/kb/articles/ufile-login-my-account-access</id>
+    <link href="https://ufileknowledgebooks.zohodesk.com/portal/en/kb/articles/ufile-login-my-account-access"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+  </entry>
+
+</feed>
